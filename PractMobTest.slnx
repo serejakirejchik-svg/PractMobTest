@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../PractMobTest.Tests/PractMobTest.Tests.vcxproj" />
+  <Project Path="PractMobTest.vcxproj" Id="d14f1493-cbe2-4f51-9414-4199e8842275" />
+</Solution>
